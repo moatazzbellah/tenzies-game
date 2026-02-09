@@ -1,0 +1,73 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Karla", sans-serif;
+}
+
+body{
+  background-color: #003049;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.tenzies{
+  max-width: 500px;
+  background-color: #eef4ed;
+  padding: 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+}
+
+h1{
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.dice{
+  padding: 22px 0px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.dice button{
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.roll-btn{
+  padding: 12px 22px;
+  background-color: #003049;
+  color: #eef4ed;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform ease 0.2s;
+}
+
+.roll-btn:hover{
+  transform: scale(1.05)
+}
+
+.tenzies span{
+  background-color: #669bbc;
+  color: #eef4ed;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 2px 6px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
